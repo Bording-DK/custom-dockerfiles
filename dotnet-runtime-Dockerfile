@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/dotnet/runtime-deps:9.0-alpine-extra
+FROM mcr.microsoft.com/dotnet/runtime-deps:10.0-alpine-extra
 
 RUN apk --no-cache add \
         msttcorefonts-installer \
